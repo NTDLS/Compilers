@@ -1,0 +1,10 @@
+# TediOS: Compilers
+
+The compilers that run in TediOS: GCC, clangd, binutils, NASM and TinyCC. The changes to them are in the `README.txt` of each.
+
+This needs the repository `System` next to it, or wherever the environment variable `TEDIOS_SYSTEM` says.
+
+- `Build.bat` builds what is in here. The results go to `FileSystem`.
+- `BuildEverything.bat` in `System` builds all repositories, and makes the images.
+
+The documentation is in `FileSystem\Documentation`, and in that of `System`: see `Guide\Building.md` there.
