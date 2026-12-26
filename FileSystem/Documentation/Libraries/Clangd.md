@@ -8,7 +8,7 @@ It compiles nothing. The compilers of TediOS are [`gcc`](GCC.md) and [`tcc`](Tin
 
 ## Building it
 
-It has 2,521 source files, more than all the rest of TediOS, so `Build.bat` of `Compilers` does not build it. It has its own, on the PC and in TediOS:
+It has 2,521 source files, more than all the rest of TediOS, so `Build.bat` of `TediOS-Compilers` does not build it. It has its own, on the PC and in TediOS:
 
 ```bat
 Source\Apps\Clangd\Build.bat
@@ -72,7 +72,7 @@ with a `main()`:
 An editor can also send the command of each file, like Visual Dev does with those of its projects: `workspace/didChangeConfiguration`, with
 `compilationDatabaseChanges` in the `settings`. Its paths have `/`.
 
-For one of `Source\Apps`, use `-std=gnu++98` and `-ffreestanding` too, as in `Source\Common\Toolchain.bat` of `System`.
+For one of `Source\Apps`, use `-std=gnu++98` and `-ffreestanding` too, as in `Source\Common\Toolchain.bat` of `TediOS-System`.
 
 ## What is different in TediOS
 

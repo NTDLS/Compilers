@@ -1,4 +1,4 @@
-GCC 15.2.0 for TediOS: gcc, g++, cc1 and cc1plus, and its C++ library. This is for all of it: Source/Common/Gcc and Gmp, LibStdCxx in the repository System, and Source/Apps/Gcc,
+GCC 15.2.0 for TediOS: gcc, g++, cc1 and cc1plus, and its C++ library. This is for all of it: Source/Common/Gcc and Gmp, LibStdCxx in the repository TediOS-System, and Source/Apps/Gcc,
 G++, Cc1 and Cc1plus. Build.bat compiles it like everything else. Nothing here is needed for that, only for another version of GCC.
 License: GPL 3, with the GCC Runtime Library Exception for what it links into applications.
 

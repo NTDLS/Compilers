@@ -3,8 +3,8 @@ set(CMAKE_SYSTEM_NAME TediOS)
 set(CMAKE_SYSTEM_PROCESSOR x86_64)
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_LIST_DIR}")
 file(TO_CMAKE_PATH "$ENV{GCC_HOME}/bin/x86_64-elf-" T)
-# The C and C++ library are in the repository System, next to this one.
-get_filename_component(F "${CMAKE_CURRENT_LIST_DIR}/../../../../../System/FileSystem" ABSOLUTE)
+# The C and C++ library are in the repository TediOS-System, next to this one.
+get_filename_component(F "${CMAKE_CURRENT_LIST_DIR}/../../../../../TediOS-System/FileSystem" ABSOLUTE)
 set(CMAKE_C_COMPILER ${T}gcc.exe)
 set(CMAKE_CXX_COMPILER ${T}g++.exe)
 set(CMAKE_AR ${T}ar.exe CACHE FILEPATH "")
